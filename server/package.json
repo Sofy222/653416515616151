@@ -1,0 +1,30 @@
+{
+  "name": "usp-generator-server",
+  "version": "1.0.0",
+  "description": "Backend API for USP Generator Telegram Mini App",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "dotenv": "^16.3.1",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.20.1",
+    "natural": "^6.12.0",
+    "compromise": "^14.10.0",
+    "sentiment": "^5.0.2",
+    "keyword-extractor": "^0.0.25",
+    "stopword": "^2.0.8",
+    "csv-parser": "^3.0.0",
+    "rate-limiter-flexible": "^3.0.8",
+    "compression": "^1.7.4",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
